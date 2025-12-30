@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Next Art';
+    font-weight: 700;
+    font-style: normal;
+    src: local("Next Art"),
+        url("../font/next-art_Bold.woff2") format('woff2'),
+        url("../font/next-art_Bold.woff") format('woff');
+    font-display: swap;
+}
